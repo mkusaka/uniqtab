@@ -8,11 +8,11 @@
   "packageManager": "pnpm@12.31.0",
   "devDependencies": {
     "@crxjs/vite-plugin": "2.4.0",
-    "@types/chrome": "0.1.43",
-    "lefthook": "2.1.9",
-    "prettier": "3.8.3",
-    "typescript": "7.0.2",
-    "vite": "8.1.7"
+    "@types/chrome": "0.3.10",
+    "lefthook": "2.3.3",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
   },
   "scripts": {
     "build": "vite build",
