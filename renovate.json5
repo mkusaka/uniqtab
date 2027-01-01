@@ -10,6 +10,12 @@
   ],
   packageRules: [
     {
+      description: "Avoid CRXJS releases that require Rollup 2.80.0, which pnpm rejects under the trust policy",
+      matchManagers: ["npm"],
+      matchPackageNames: ["@crxjs/vite-plugin"],
+      allowedVersions: "!/^(?:2\\.5\\.0|2\\.6\\.[01]|2\\.7\\.[01]|3\\.0\\.0)$/",
+    },
+    {
       description: "Group minor, patch, and pin updates for npm production dependencies",
       groupName: "dependencies (non-major)",
       matchManagers: ["npm"],
